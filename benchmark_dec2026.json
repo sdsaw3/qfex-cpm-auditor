@@ -1,0 +1,210 @@
+{
+  "window_utc": [
+    "2026-12-03 03:16 UTC",
+    "2026-12-13 02:15 UTC"
+  ],
+  "total_rounds": 206974,
+  "total_volume_usd": 170192869.37,
+  "unique_wallets": 55,
+  "markets_10d": {
+    "US500-USD": {
+      "rounds": 165793,
+      "vol_m": 135.393,
+      "cpm": 39.61,
+      "med_dur_s": 4.76,
+      "taker_exit_pct": 69.3
+    },
+    "US100-USD": {
+      "rounds": 18879,
+      "vol_m": 28.567,
+      "cpm": 74.83,
+      "med_dur_s": 5.31,
+      "taker_exit_pct": 62.4
+    },
+    "SNDK-USD": {
+      "rounds": 17894,
+      "vol_m": 5.363,
+      "cpm": 264.38,
+      "med_dur_s": 9.95,
+      "taker_exit_pct": 19.1
+    },
+    "GOLD-USD": {
+      "rounds": 3060,
+      "vol_m": 0.385,
+      "cpm": 135.27,
+      "med_dur_s": 12.34,
+      "taker_exit_pct": 28.5
+    },
+    "AAPL-USD": {
+      "rounds": 1006,
+      "vol_m": 0.367,
+      "cpm": 122.89,
+      "med_dur_s": 5.24,
+      "taker_exit_pct": 87.1
+    },
+    "TSLA-USD": {
+      "rounds": 309,
+      "vol_m": 0.101,
+      "cpm": 122.46,
+      "med_dur_s": 5.47,
+      "taker_exit_pct": 84.3
+    },
+    "COPPER-USD": {
+      "rounds": 31,
+      "vol_m": 0.017,
+      "cpm": 261.61,
+      "med_dur_s": 38.86,
+      "taker_exit_pct": 0.0
+    },
+    "BRENT-USD": {
+      "rounds": 2,
+      "vol_m": 0.0,
+      "cpm": 523.68,
+      "med_dur_s": 84.19,
+      "taker_exit_pct": 38.4
+    }
+  },
+  "by_period": {
+    "US500-USD": {
+      "wknd_before": {
+        "rounds": 15206,
+        "vol_m": 12.36,
+        "cpm": 22.91,
+        "med_dur_s": 4.67,
+        "taker_exit_pct": 80.4
+      },
+      "wkday_dec7_11": {
+        "rounds": 98887,
+        "vol_m": 78.951,
+        "cpm": 42.78,
+        "med_dur_s": 4.77,
+        "taker_exit_pct": 65.7
+      },
+      "wknd_after": {
+        "rounds": 14947,
+        "vol_m": 9.797,
+        "cpm": 8.92,
+        "med_dur_s": 1.71,
+        "taker_exit_pct": 87.3
+      }
+    },
+    "US100-USD": {
+      "wknd_before": {
+        "rounds": 660,
+        "vol_m": 0.715,
+        "cpm": 100.48,
+        "med_dur_s": 8.91,
+        "taker_exit_pct": 57.0
+      },
+      "wkday_dec7_11": {
+        "rounds": 17085,
+        "vol_m": 26.881,
+        "cpm": 75.34,
+        "med_dur_s": 5.38,
+        "taker_exit_pct": 61.7
+      },
+      "wknd_after": {
+        "rounds": 1115,
+        "vol_m": 0.969,
+        "cpm": 41.76,
+        "med_dur_s": 2.4,
+        "taker_exit_pct": 86.9
+      }
+    },
+    "SNDK-USD": {
+      "wknd_before": {
+        "rounds": 1790,
+        "vol_m": 0.405,
+        "cpm": 272.04,
+        "med_dur_s": 17.11,
+        "taker_exit_pct": 11.2
+      },
+      "wkday_dec7_11": {
+        "rounds": 11158,
+        "vol_m": 3.607,
+        "cpm": 271.3,
+        "med_dur_s": 10.14,
+        "taker_exit_pct": 18.1
+      },
+      "wknd_after": {
+        "rounds": 1749,
+        "vol_m": 0.479,
+        "cpm": 132.89,
+        "med_dur_s": 4.95,
+        "taker_exit_pct": 59.0
+      }
+    },
+    "GOLD-USD": {
+      "wknd_before": {
+        "rounds": 209,
+        "vol_m": 0.027,
+        "cpm": 124.36,
+        "med_dur_s": 37.11,
+        "taker_exit_pct": 17.6
+      },
+      "wkday_dec7_11": {
+        "rounds": 238,
+        "vol_m": 0.142,
+        "cpm": 92.89,
+        "med_dur_s": 6.85,
+        "taker_exit_pct": 51.0
+      }
+    },
+    "AAPL-USD": {
+      "wknd_before": {
+        "rounds": 150,
+        "vol_m": 0.058,
+        "cpm": 157.97,
+        "med_dur_s": 5.04,
+        "taker_exit_pct": 90.3
+      },
+      "wkday_dec7_11": {
+        "rounds": 294,
+        "vol_m": 0.102,
+        "cpm": 123.66,
+        "med_dur_s": 4.71,
+        "taker_exit_pct": 80.2
+      },
+      "wknd_after": {
+        "rounds": 27,
+        "vol_m": 0.009,
+        "cpm": 80.7,
+        "med_dur_s": 4.02,
+        "taker_exit_pct": 95.7
+      }
+    },
+    "TSLA-USD": {
+      "wkday_dec7_11": {
+        "rounds": 29,
+        "vol_m": 0.002,
+        "cpm": 235.87,
+        "med_dur_s": 21.37,
+        "taker_exit_pct": 0.0
+      },
+      "wknd_after": {
+        "rounds": 280,
+        "vol_m": 0.099,
+        "cpm": 120.16,
+        "med_dur_s": 5.43,
+        "taker_exit_pct": 86.1
+      }
+    },
+    "COPPER-USD": {},
+    "BRENT-USD": {
+      "wknd_before": {
+        "rounds": 1,
+        "vol_m": 0.0,
+        "cpm": 548.31,
+        "med_dur_s": 8.93,
+        "taker_exit_pct": 100.0
+      },
+      "wkday_dec7_11": {
+        "rounds": 1,
+        "vol_m": 0.0,
+        "cpm": 508.33,
+        "med_dur_s": 159.44,
+        "taker_exit_pct": 0.0
+      }
+    }
+  }
+}

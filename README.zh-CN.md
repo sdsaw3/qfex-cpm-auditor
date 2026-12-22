@@ -40,6 +40,7 @@ python3 qfex_cpm_audit.py --csv < fills.csv
 - QFEX 交易机器人英文主页: https://sypherscore.com/qfex-trading-bot
 - QFEX 实时执行成本基准与计算器: https://sypherscore.com/qfex-cost-benchmark
 - QFEX 交互式配置教程: https://sypherscore.com/vesper/guide/qfex
+- QFEX 实盘成本与机器人演示视频 (YouTube): https://youtu.be/HV-jIxSn_So
 - Vesper DeFiLlama 数据页: https://defillama.com/protocol/vesper-by-sypherscore
 
 ## 免责声明

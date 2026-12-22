@@ -60,6 +60,7 @@ python3 -W error -m unittest discover -s . -p "test_*.py" -v
 - US500 vs US100 Paired Study (173/177 Hours): https://sypherscore.com/qfex-us500-vs-us100-farming
 - Vesper vs Hummingbot on QFEX: https://sypherscore.com/qfex-vs-hummingbot
 - QFEX Bot Setup Guide: https://sypherscore.com/vesper/guide/qfex
+- QFEX Video Walkthrough & Benchmark Audit (YouTube): https://youtu.be/HV-jIxSn_So
 - Vesper Open-Source Documentation Hub: https://github.com/sdsaw3/vesper-by-sypherscore
 
 ## License

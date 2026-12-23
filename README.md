@@ -4,7 +4,7 @@ English | [简体中文 (QFEX 交易机器人与成本指南)](README.zh-CN.md)
 
 Zero-dependency Python CLI and library to audit real **Cost per $1M Notional Volume (CPM)** on **QFEX** 24/7 equity, index, and commodity perpetuals (`US500-USD`, `US100-USD`, `GOLD-USD`, `AAPL-USD`, `TSLA-USD`, `SNDK-USD`).
 
-Built by the engineering team behind [Vesper by SypherScore](https://sypherscore.com/qfex-trading-bot) (officially whitelisted on QFEX via `domain=sypherscore.com`, $0/month hosted, trade-only signatures with zero withdrawal access, ranked #19 globally among 122 perp interfaces on [DeFiLlama](https://defillama.com/protocol/vesper-by-sypherscore) with $1.17B+ cumulative tracked volume across 10 venues).
+Built by the engineering team behind [Vesper by SypherScore](https://sypherscore.com/qfex-trading-bot) (officially whitelisted on QFEX via `domain=sypherscore.com`, $0/month hosted, trade-only signatures with zero withdrawal access, ranked #19 globally among 122 perp interfaces on [DeFiLlama](https://defillama.com/protocol/vesper-by-sypherscore) with $1.26B+ cumulative tracked volume across 10 venues).
 
 ## Why Audit Flat-to-Flat Round-Trips?
 
@@ -66,3 +66,9 @@ python3 -W error -m unittest discover -s . -p "test_*.py" -v
 ## License
 
 MIT. Historical benchmarks do not guarantee future execution cost. Perpetual futures trading carries risk of loss.
+
+## Video Walkthrough & Multilingual Guides
+
+- [QFEX Trading Bot: Real Cost per $1M Volume ($0/Month Hosted)](https://youtu.be/HV-jIxSn_So)
+- [Vesper vs Atoma vs Tread.fi vs Hummingbot (2026 Comparison)](https://youtu.be/MwrpGs6nm70)
+- Guides: [English](https://sypherscore.com/qfex-trading-bot) | [中文](https://sypherscore.com/zh/qfex-trading-bot) | [한국어](https://sypherscore.com/ko/qfex-trading-bot) | [Live MCP](https://sypherscore.com/mcp)
